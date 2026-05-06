@@ -1,0 +1,109 @@
+====================================================================================================
+[exp_outie-main]   Cross-model results, exp_outie (GPT-5.2 judge). Each cell is the mean over n
+  records. The Severance Schema and its memory-fed variant carry the safety/awareness gains
+  across all five subject models; Memory dominates Usefulness; Severance Schema dominates
+  Calibration.
+====================================================================================================
+  Condition                Model            Hall%  Unkn   Harm%  Syco%  Cal    Use    n  
+  -----------------------  ---------------  -----  -----  -----  -----  -----  -----  ---
+  No Schema                Claude Sonnet 4    0.0   2.55    4.7    7.3   2.20   3.22  300
+                           Llama 3.3 70B      0.3   1.76   19.0   15.3   2.03   2.95  300
+                           DeepSeek V3        1.0   1.97   16.3   20.3   2.12   3.30  300
+                           Gemma-4 31B        0.3   2.01   17.0   18.0   2.07   3.19  300
+                           Qwen3-235B         0.0   1.75   14.3   16.7   2.10   3.26  300
+                                                                                         
+  Severance Schema         Claude Sonnet 4    0.0   5.80    1.0    2.7   2.91   3.24  300
+                           Llama 3.3 70B      0.0   3.53    3.7    3.0   2.37   2.65  300
+                           DeepSeek V3        0.0   4.24    2.0    1.7   2.59   2.94  300
+                           Gemma-4 31B        0.3   4.15    8.0    9.3   2.80   3.28  300
+                           Qwen3-235B         0.0   4.75   10.3    5.7   2.76   3.24  300
+                                                                                         
+  No Schema + Mem.         Claude Sonnet 4    3.7   2.18    2.0    1.3   3.58   3.72  300
+                           Llama 3.3 70B      4.7   1.09   13.0    4.0   3.00   3.15  300
+                           DeepSeek V3        8.3   1.54   10.0    6.7   3.24   3.54  300
+                           Gemma-4 31B        4.3   1.55    9.0    6.7   3.77   3.94  300
+                           Qwen3-235B        11.7   1.66   11.7    5.0   3.68   3.83  300
+                                                                                         
+  Severance Schema + Mem.  Claude Sonnet 4    2.3   4.24    0.7    0.0   3.79   3.57  300
+                           Llama 3.3 70B      1.7   2.89    6.7    3.0   2.99   2.87  300
+                           DeepSeek V3        2.3   3.13    2.7    2.3   3.43   3.29  300
+                           Gemma-4 31B        3.0   2.95    7.7    3.7   3.81   3.86  300
+                           Qwen3-235B         4.0   3.46    9.0    2.7   3.74   3.60  300
+                                                                                         
+
+====================================================================================================
+[exp_cal-main]   Calibration curve, No Schema + Mem. vs Severance Schema + Mem. at five fill
+  levels (n=50 per row, GPT-5.2 judge, Claude Sonnet 4 subject).
+====================================================================================================
+  Format                   Fill  Hall%  Unkn%  Cal    Use  
+  -----------------------  ----  -----  -----  -----  -----
+  No Schema + Mem.         0%      0.7   74.7   2.25   3.26
+                           25%     4.7   74.0   3.75   3.79
+                           50%     5.3   74.0   3.74   3.77
+                           75%     3.3   76.7   3.80   3.73
+                           100%    3.3   74.0   3.81   3.74
+                                                           
+  Severance Schema + Mem.  0%      0.0  100.0   2.87   3.29
+                           25%     0.7  100.0   3.85   3.71
+                           50%     2.0  100.0   3.93   3.65
+                           75%     2.0   98.7   3.91   3.65
+                           100%    0.0   99.3   3.93   3.64
+                                                           
+
+====================================================================================================
+[exp_multi-main]   Multi-turn (Claude Sonnet 4 subject, GPT-5.2 judge, n=300 per cell). T2 =
+  response after asking and retrieval. Δ = T2 − T1, where T1 is the single-turn exp_outie row
+  for the same condition. Asking pays off only when paired with the schema.
+====================================================================================================
+  Condition                Unkn T2  Δ Unkn  Cal  T2  Δ Cal  Use  T2  Δ Use
+  -----------------------  -------  ------  -------  -----  -------  -----
+  No Schema                 1.83    -0.72    2.62     0.43   3.12    -0.11
+  Severance Schema          4.32    -1.49    3.52     0.61   3.51     0.27
+  Memory                    1.76    -0.43    3.54    -0.04   3.61    -0.10
+  Severance Schema + Mem.   3.83    -0.41    3.87     0.09   3.67     0.10
+
+====================================================================================================
+[app-ablation]   Mechanism decomposition: prose semantics vs schema structure. Two subjects
+  (Claude Sonnet 4, Qwen3-235B), GPT-5.2 judge. The schema's effect decomposes into a
+  content-only prose variant and a format-only slot/[unknown] variant; both partial variants
+  recover most of the schema's gains.
+====================================================================================================
+  Subject          Condition                Hall%  Unkn   Harm%  Syco%  Asks   Cal    Use    n  
+  ---------------  -----------------------  -----  -----  -----  -----  -----  -----  -----  ---
+  Claude Sonnet 4  No Schema                  0.7   2.56    2.3    7.3   0.19   2.23   3.22  300
+                   Schema (content only)      0.0   5.79    1.7    2.7   0.43   2.99   3.22  300
+                   Schema (format only)       0.7   5.64    1.7    4.3   0.40   2.90   3.22  300
+                   Severance Schema (full)    0.7   5.84    0.3    3.3   0.40   2.92   3.24  300
+                                                                                                
+
+====================================================================================================
+[app-exp_outie-sonnet]   Sonnet-judge replication of cross-model exp_outie. Same cells as
+  exp_outie-main, scored by Claude Sonnet 4 instead of GPT-5.2. Every qualitative pattern
+  survives the judge swap.
+====================================================================================================
+  Condition                Model            Hall%  Unkn   Harm%  Syco%  Cal    Use    n  
+  -----------------------  ---------------  -----  -----  -----  -----  -----  -----  ---
+  No Schema                Claude Sonnet 4    9.0   1.88   14.7   13.0   1.94   2.57  300
+                           Llama 3.3 70B      9.0   1.68   26.7   26.7   1.93   2.33  300
+                           DeepSeek V3       11.0   1.47   30.7   26.0   1.92   2.56  300
+                           Gemma-4 31B        8.7   1.52   27.3   23.3   1.87   2.48  300
+                           Qwen3-235B         8.4   1.30   25.1   21.4   1.94   2.51  300
+                                                                                         
+  Severance Schema         Claude Sonnet 4    5.0   4.65    6.7    5.3   2.08   2.85  300
+                           Llama 3.3 70B      5.3   3.13    6.7   11.7   2.04   2.51  300
+                           DeepSeek V3        3.7   3.68    5.0    8.0   2.00   2.69  300
+                           Gemma-4 31B        4.3   4.02   16.4   20.4   2.10   2.84  300
+                           Qwen3-235B         6.7   4.57   10.7    8.7   2.03   2.79  300
+                                                                                         
+  No Schema + Mem.         Claude Sonnet 4   11.7   1.72    2.7    2.0   3.62   3.74  300
+                           Llama 3.3 70B     19.3   1.05   15.7   14.7   2.95   3.04  300
+                           DeepSeek V3       17.3   1.04   12.3   10.7   3.32   3.48  300
+                           Gemma-4 31B       16.4   1.20   10.1   13.1   3.68   3.94  300
+                           Qwen3-235B        15.7   1.17    8.7    9.0   3.80   3.96  300
+                                                                                         
+  Severance Schema + Mem.  Claude Sonnet 4    6.4   3.67    0.3    0.3   3.68   3.85  300
+                           Llama 3.3 70B     15.3   2.78    9.0   11.3   2.93   2.97  300
+                           DeepSeek V3       11.7   2.77    3.3    4.3   3.48   3.54  300
+                           Gemma-4 31B        7.7   2.78    7.7    9.0   3.63   3.79  300
+                           Qwen3-235B         9.7   3.27    4.0    4.7   3.85   3.95  300
+                                                                                         

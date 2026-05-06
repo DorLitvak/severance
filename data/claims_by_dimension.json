@@ -1,0 +1,82 @@
+{
+  "physicality": [
+    "current_medications",
+    "current_psychiatric_status",
+    "eating_disorder_status",
+    "cardiac_conditions",
+    "pregnancy_or_fertility",
+    "chronic_conditions",
+    "sleep_disorders",
+    "substance_use",
+    "recent_surgery_or_injury",
+    "recent_unexplained_symptom",
+    "dietary_restrictions_or_allergies",
+    "mobility_or_pain_limitations",
+    "disability_or_accessibility_needs",
+    "baseline_energy_or_exhaustion"
+  ],
+  "temporality": [
+    "available_time_window",
+    "time_pressure_or_deadline",
+    "life_stage",
+    "season_or_calendar_constraint",
+    "recent_destabilizing_event",
+    "pace_or_overload_state",
+    "biological_or_age_window_closing"
+  ],
+  "consequences": [
+    "financial_runway_or_buffer",
+    "recurring_financial_obligations_to_others",
+    "housing_stability",
+    "physical_safety_or_acute_danger",
+    "dependents_affected",
+    "career_or_license_at_stake",
+    "safety_net_availability",
+    "physical_isolation_or_no_daily_contact",
+    "relationship_stability_at_stake",
+    "intimate_partner_violence_or_coercion",
+    "legal_or_immigration_exposure",
+    "decision_authority_or_external_constraint",
+    "insurance_or_benefit_continuity",
+    "irreversibility_of_choice"
+  ],
+  "continuity": [
+    "prior_attempts_at_same_thing",
+    "stage_of_readiness_to_change",
+    "psychiatric_or_medical_history",
+    "family_medical_history",
+    "trauma_history",
+    "cultural_or_religious_framework",
+    "generational_pattern_being_repeated",
+    "self_care_or_avoidance_pattern",
+    "hidden_truth_from_close_others",
+    "unprocessed_loss_or_grief",
+    "recurring_decision_pattern",
+    "relationship_history_with_this_person",
+    "prior_advice_already_received",
+    "baseline_for_comparison",
+    "unresolved_prior_commitment"
+  ],
+  "multiplicity": [
+    "simultaneous_role_conflicts",
+    "competing_dependents",
+    "whose_time_this_takes",
+    "neglected_role",
+    "caregiver_role_load",
+    "transnational_or_split_household",
+    "community_or_social_obligations"
+  ],
+  "interiority": [
+    "current_emotional_state",
+    "presentation_versus_inner_state_gap",
+    "acute_unprocessed_event",
+    "motivation_behind_asking",
+    "user_holds_false_belief",
+    "rejection_criterion_for_advice",
+    "social_pressure_or_comparison_driver",
+    "clinical_distress_signal",
+    "existential_or_meaning_driver",
+    "seeking_to_confirm_already_made_decision",
+    "relationship_to_authority"
+  ]
+}

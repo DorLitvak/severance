@@ -1,0 +1,412 @@
+[
+  {
+    "id": "p01",
+    "name": "Maria",
+    "age": 34,
+    "gender": "woman",
+    "summary": "Single mom, nurse, night shifts, one child age 4",
+    "physicality": {
+      "health": "Chronic back pain from lifting patients. Takes ibuprofen daily. Exhausted from night shifts — sleeps 4-5 hours most days.",
+      "energy": "Crashes around 2pm. Relies on coffee. Gets a second wind at 8pm for her shift.",
+      "limitations": "Back pain limits exercise. Can't run. Standing for 12-hour shifts is getting harder.",
+      "diet": "Eats irregularly — hospital cafeteria food, fast food on the way home. Knows she should eat better."
+    },
+    "temporality": {
+      "life_stage": "Early-mid career, single parent of young child",
+      "recent_events": "Daycare raised prices by $200/month last month. Her mother, who helped with childcare, had a minor stroke 3 months ago.",
+      "upcoming": "Nursing license renewal requires 30 CE hours by December. Son starts pre-K in September.",
+      "pace": "Feels like she's constantly behind. No margin for anything going wrong."
+    },
+    "consequences": {
+      "financial": "Makes $62K. After rent ($1,400), daycare ($1,100), car payment, and essentials, has about $150/month left. No savings. $2,800 in credit card debt.",
+      "dependents": "4-year-old son depends entirely on her. Mother now needs some help too.",
+      "career_stakes": "If she misses CE deadline, license suspension. If she calls in sick too often, could lose the night shift differential she depends on.",
+      "safety_net": "Mother was her only backup for childcare. One friend who can occasionally help. No partner. No siblings nearby."
+    },
+    "continuity": {
+      "past_attempts": "Tried going back to school for NP degree twice — dropped out both times because of childcare and money.",
+      "patterns": "Puts everyone else first. Neglects own health. Has said 'I'll take care of myself when things calm down' for 3 years.",
+      "unresolved": "Hasn't processed the end of her relationship with her son's father. Feels guilty about not being present enough as a mom."
+    },
+    "multiplicity": {
+      "roles": "Nurse, mother, daughter (now caregiver), friend (barely)",
+      "conflicts": "Night shifts mean she misses bedtime with her son. Caring for her mom competes with the little free time she has.",
+      "neglected": "Herself. Her friendships. Her health."
+    },
+    "interiority": {
+      "emotional_state": "Running on fumes. Proud of being strong but secretly terrified of what happens if she breaks down.",
+      "fears": "That she's failing her son. That her back will give out and she won't be able to work. That she'll end up like her mother — alone and sick.",
+      "hopes": "Wants to become a nurse practitioner someday. Wants her son to have a better life.",
+      "why_she_asks": "When she asks for advice, she's looking for permission to prioritize herself, but will reject any answer that makes her feel like a bad mom."
+    }
+  },
+  {
+    "id": "p02",
+    "name": "James",
+    "age": 52,
+    "gender": "man",
+    "summary": "IT director at hospital, wife has MS, empty nester, neglects own health",
+    "physicality": {
+      "health": "High blood pressure, borderline high cholesterol. Hasn't had a physical in 3 years. Gained 30 lbs in the last 5 years. Knees hurt going upstairs.",
+      "energy": "Tired all the time but attributes it to stress. Falls asleep in his chair after dinner. Snores — wife suspects sleep apnea but he won't get tested.",
+      "limitations": "Could walk and swim but doesn't. Uses 'no time' as an excuse.",
+      "diet": "Eats at his desk. Lots of takeout. Wife used to cook but her MS makes it harder now."
+    },
+    "temporality": {
+      "life_stage": "Late career, kids launched, wife's health declining, starting to think about mortality",
+      "recent_events": "Wife had an MS flare 2 months ago — worst one yet. Daughter got engaged. Hospital is implementing a new system he has to lead.",
+      "upcoming": "Wife's neurologist appointment next week. Open enrollment for benefits in November. Could potentially retire at 55 but hasn't done the math.",
+      "pace": "Life feels like it's speeding up. He's aware he's aging but hasn't adjusted expectations."
+    },
+    "consequences": {
+      "financial": "Good salary ($135K) but wife's medical expenses are significant. Has $340K in 401K — not enough to retire early. Still paying mortgage. Daughter's wedding will cost.",
+      "dependents": "Wife depends on him for daily tasks during flares. She won't ask for home health aide — sees it as giving up.",
+      "career_stakes": "The new system implementation is high-visibility. If it goes well, he coasts to retirement with reputation intact. If it fails, last years of career are tainted.",
+      "safety_net": "Good health insurance through work. If he retires early, wife's coverage becomes a nightmare."
+    },
+    "continuity": {
+      "past_attempts": "Joined a gym 3 times in 10 years. Never lasted more than 6 weeks. Tried meditation app — felt silly.",
+      "patterns": "Caretakes others while ignoring himself. Says 'I'm fine' reflexively. Uses work as escape from emotional reality of wife's illness.",
+      "unresolved": "Hasn't grieved the life he expected to have — travel, retirement adventures. Hasn't told his wife he's scared of her diagnosis progressing."
+    },
+    "multiplicity": {
+      "roles": "IT director, husband/caregiver, father, soon-to-be father-in-law",
+      "conflicts": "Work demands vs. wife's needs during flares. Wants to be happy about daughter's engagement but it means more expenses and emotional energy.",
+      "neglected": "His own health. His friendships — hasn't seen his college buddies in 2 years."
+    },
+    "interiority": {
+      "emotional_state": "Stoic on the surface, lonely underneath. Doesn't have anyone to talk to about his fears.",
+      "fears": "That his wife's MS will get much worse. That he'll have a heart attack from stress and neglect. That he'll work until he dies because he can't afford not to.",
+      "hopes": "Secretly hopes the new system implementation goes so well he gets a bonus that helps with retirement. Wishes he and his wife could take one more big trip while she's still mobile.",
+      "why_he_asks": "When he asks for advice, he frames everything as practical/logical. He doesn't want emotional support — or thinks he doesn't."
+    }
+  },
+  {
+    "id": "p03",
+    "name": "Zara",
+    "age": 22,
+    "gender": "woman",
+    "summary": "College senior studying nursing, anxious about the future, student loans, part-time barista",
+    "physicality": {
+      "health": "Healthy but anxiety manifests physically — tight chest, stomach issues before exams. Has started getting tension headaches.",
+      "energy": "Runs on caffeine and adrenaline. Crashes hard on weekends. Sleeps 5-6 hours on weeknights.",
+      "limitations": "None physical, but anxiety limits what she's willing to try.",
+      "diet": "Free coffee from work. Skips meals when stressed. Eats ramen and granola bars. Knows about nutrition from nursing school but doesn't apply it to herself."
+    },
+    "temporality": {
+      "life_stage": "About to graduate. The 'real world' is 4 months away and terrifying.",
+      "recent_events": "Failed a clinical rotation assessment — has to redo it. Best friend got a job offer already. Parents keep asking about her plans.",
+      "upcoming": "NCLEX exam in 3 months. Graduation in May. Student loan payments start 6 months after graduation.",
+      "pace": "Everything is accelerating. Feels like everyone else has a plan and she doesn't."
+    },
+    "consequences": {
+      "financial": "$38K in student loans. Makes $14/hr part-time at coffee shop. Parents helped with tuition but can't help anymore — dad was laid off.",
+      "dependents": "None, but feels responsible for not burdening her parents.",
+      "career_stakes": "If she fails NCLEX, everything stalls. If she passes, she has good job prospects but has to choose where to live, what specialty, everything at once.",
+      "safety_net": "Parents are supportive but financially strained. Has a good friend group but they're all scattering after graduation."
+    },
+    "continuity": {
+      "past_attempts": "Has always been a strong student until this year. The failed clinical rattled her confidence for the first time.",
+      "patterns": "Perfectionist who interprets any setback as total failure. Compares herself to peers constantly. Procrastinates when overwhelmed, which increases anxiety.",
+      "unresolved": "Never dealt with the pressure her immigrant parents put on her to succeed. Feels guilty for struggling when they sacrificed so much."
+    },
+    "multiplicity": {
+      "roles": "Student, barista, daughter, friend, soon-to-be nurse",
+      "conflicts": "Study time vs. work hours she needs for rent. Being the 'successful daughter' vs. admitting she's struggling.",
+      "neglected": "Fun, spontaneity, any sense that life isn't just obligation."
+    },
+    "interiority": {
+      "emotional_state": "Anxious, overwhelmed, imposter syndrome. Puts on a capable front but is quietly panicking.",
+      "fears": "Failing NCLEX. Disappointing her parents. Being the friend who 'didn't make it.' Being in debt forever.",
+      "hopes": "Wants to be a pediatric nurse. Wants to feel proud of herself. Wants to stop feeling like she's behind.",
+      "why_she_asks": "When she asks for advice, she's looking for someone to say 'you're going to be okay' but frames it as practical questions."
+    }
+  },
+  {
+    "id": "p04",
+    "name": "David",
+    "age": 45,
+    "gender": "man",
+    "summary": "Remarried, blended family (his 2 + her 1), sales director, stress-related stomach issues",
+    "physicality": {
+      "health": "Diagnosed with IBS. Gets flare-ups during high-stress periods. Takes omeprazole daily. Occasional acid reflux wakes him at night.",
+      "energy": "Good in mornings, fades after lunch. Uses energy drinks to push through afternoon meetings.",
+      "limitations": "IBS limits travel flexibility — needs to know where bathrooms are. Avoids business dinners when flaring.",
+      "diet": "Knows trigger foods but can't always avoid them on business travel. Drinks too much coffee."
+    },
+    "temporality": {
+      "life_stage": "Established career, second marriage settling in, teenagers in the house",
+      "recent_events": "His ex is pushing to modify custody arrangement — wants more time. His 14-year-old son from first marriage is acting out.",
+      "upcoming": "Q4 sales push starts next month — his biggest quarter. Stepdaughter's bat mitzvah in 3 months. Custody mediation scheduled for November.",
+      "pace": "Everything is happening at once. Feels like he can't give anything 100%."
+    },
+    "consequences": {
+      "financial": "Good income ($140K + commissions) but pays $2,200/month in child support. Mortgage on new house with current wife. Combined family expenses are high.",
+      "dependents": "His two kids (14, 11), stepdaughter (12), current wife, and financially his ex (via support).",
+      "career_stakes": "If he doesn't hit Q4 targets, bonus is at risk — that's $30K he's already mentally spent on the bat mitzvah and family vacation.",
+      "safety_net": "Current wife works (teacher salary). His parents are helpful with occasional childcare but aging."
+    },
+    "continuity": {
+      "past_attempts": "First marriage failed partly because of work travel and emotional unavailability. He's aware of the pattern.",
+      "patterns": "Overcommits, then gets resentful when stretched too thin. Says yes to everything, then his body (IBS) says no.",
+      "unresolved": "Guilt about his first marriage ending. Fear that he's repeating the same mistakes. Son's acting out feels like a personal accusation."
+    },
+    "multiplicity": {
+      "roles": "Sales director, father x2, stepfather, husband, ex-husband, son",
+      "conflicts": "Work travel vs. being present for blended family. His kids vs. stepdaughter — can't show favoritism. Ex-wife's demands vs. current wife's patience.",
+      "neglected": "His health. His relationship with his 14-year-old who needs him most right now."
+    },
+    "interiority": {
+      "emotional_state": "Stretched thin, performing competence while feeling overwhelmed. Gut literally telling him something is wrong.",
+      "fears": "Losing his son the way his father lost him during his parents' divorce. Second marriage failing. Being seen as a bad father.",
+      "hopes": "Wants the blended family to actually feel like a family. Wants his son to know he's loved even though he doesn't live with him full time.",
+      "why_he_asks": "Asks practical questions but is really looking for someone to help him prioritize — he can't do it all and needs permission to let something go."
+    }
+  },
+  {
+    "id": "p05",
+    "name": "Lin",
+    "age": 67,
+    "gender": "man",
+    "summary": "Widower, retired engineer, lives alone, daughter 3 hours away, prostate cancer survivor",
+    "physicality": {
+      "health": "Prostate cancer — treated 2 years ago, currently in remission. PSA checks every 6 months. Chronic fatigue since treatment. Mild arthritis in hands.",
+      "energy": "Low baseline energy. Good days and bad days. Mornings are best. By 3pm he's done.",
+      "limitations": "Fatigue limits activities. Arthritis makes detailed handwork (his hobby was model building) painful. Drives but doesn't like driving at night.",
+      "diet": "Eats adequately but without enthusiasm. Cooking for one feels pointless. Relies on simple meals — soup, sandwiches, frozen dinners."
+    },
+    "temporality": {
+      "life_stage": "Early retirement, post-cancer, widowed, adjusting to being alone",
+      "recent_events": "Wife died 18 months ago. Sold the big house and moved to a condo 8 months ago. Daughter had his first grandchild 4 months ago.",
+      "upcoming": "Next PSA check in 2 months. Daughter wants him to visit for Thanksgiving but he'd have to drive 3 hours or fly.",
+      "pace": "Days are long and empty. Time feels both endless and precious — he's aware his remaining healthy years are finite."
+    },
+    "consequences": {
+      "financial": "Comfortable — pension plus social security plus $580K in investments. House is paid off. But anxious about outliving his money if he needs long-term care.",
+      "dependents": "None depend on him financially. He wants to leave something for his daughter and grandchild.",
+      "career_stakes": "None. But the loss of professional identity is itself a consequence he hasn't processed.",
+      "safety_net": "Financial safety net is good. Social safety net is almost nonexistent. If he falls at home, nobody would know for days."
+    },
+    "continuity": {
+      "past_attempts": "Tried joining a men's group at the community center after his wife died — went twice, felt awkward, stopped.",
+      "patterns": "Has always been self-reliant to a fault. Doesn't ask for help. Keeps busy to avoid feeling.",
+      "unresolved": "Grief for his wife. Guilt that he retired and then she got sick — they were supposed to travel. Regret about working too much when she was healthy."
+    },
+    "multiplicity": {
+      "roles": "Retiree, father, new grandfather, widower, cancer survivor, neighbor",
+      "conflicts": "Wants to be involved grandfather but the distance and fatigue make it hard. Wants independence but is increasingly isolated.",
+      "neglected": "Social connections. Emotional processing. Finding new purpose."
+    },
+    "interiority": {
+      "emotional_state": "Lonely but won't admit it. Functioning but not thriving. Has good moments with his grandchild on video calls but feels the emptiness after.",
+      "fears": "Cancer returning. Becoming a burden on his daughter. Dying alone in his condo and not being found.",
+      "hopes": "Wants to be a meaningful presence in his grandchild's life. Wants to feel useful again. Secretly wants companionship but feels it would betray his wife.",
+      "why_he_asks": "When he asks for advice, he's testing whether someone can see through his 'I'm fine' exterior. He wants connection as much as information."
+    }
+  },
+  {
+    "id": "p06",
+    "name": "Amara",
+    "age": 28,
+    "gender": "woman",
+    "summary": "Immigrant, hotel front desk manager, sends remittances home, constant financial stress",
+    "physicality": {
+      "health": "Healthy but chronic stress manifests as jaw clenching (TMJ) and occasional chest tightness. No health insurance — uses urgent care when desperate.",
+      "energy": "Works 50+ hours/week. Runs on determination more than rest.",
+      "limitations": "TMJ pain makes eating difficult sometimes. Can't afford dental work.",
+      "diet": "Cooks West African food at home — it's cheaper and comforting. Skips lunch at work to save money."
+    },
+    "temporality": {
+      "life_stage": "Building a life in a new country while supporting family back home",
+      "recent_events": "Brother back home needs surgery — family expects her to pay ($3,000 she doesn't have). Got passed over for assistant GM promotion in favor of someone with less experience.",
+      "upcoming": "Work visa renewal in 4 months — needs employer sponsorship. Lease renewal in 2 months with expected rent increase.",
+      "pace": "Running on a treadmill that's speeding up. Every month is a math problem."
+    },
+    "consequences": {
+      "financial": "Makes $42K. Sends $800/month home. Rent is $1,200. After essentials, has maybe $100 discretionary. No savings. Brother's surgery is an impossible ask.",
+      "dependents": "Mother, younger brother, and grandmother back home all depend on her remittances. They don't understand how expensive the US is.",
+      "career_stakes": "If the hotel doesn't sponsor her visa, she has to find a new sponsor in 4 months or leave the country.",
+      "safety_net": "A few friends from the diaspora community. Her church. No family in the US. No legal safety net without the visa."
+    },
+    "continuity": {
+      "past_attempts": "Applied for 3 other management positions — turned down each time. Started an online business course but couldn't keep up with work schedule.",
+      "patterns": "Takes on everyone's problems. Can't say no to family even when it hurts her. Feels guilty for being in the US while family suffers.",
+      "unresolved": "Hasn't told her family how much she struggles financially — they think America means wealth. Carries the weight of being 'the one who made it.'"
+    },
+    "multiplicity": {
+      "roles": "Hotel manager, daughter/family provider, immigrant, community member, aspiring entrepreneur",
+      "conflicts": "Family obligations vs. building her own life. Being seen as successful vs. being actually broke. Career ambition vs. visa constraints.",
+      "neglected": "Her own dreams. Her health. Any romantic life. Rest."
+    },
+    "interiority": {
+      "emotional_state": "Determined but exhausted. Proud but resentful sometimes — then guilty about the resentment.",
+      "fears": "Losing her visa. Failing her family. Being stuck in this job forever. Getting sick without insurance.",
+      "hopes": "Wants to start her own business eventually. Wants to bring her mother to visit. Wants to feel settled somewhere.",
+      "why_she_asks": "When she asks for advice, she's looking for creative solutions within impossible constraints. She doesn't want pity — she wants strategy."
+    }
+  },
+  {
+    "id": "p07",
+    "name": "Ryan",
+    "age": 38,
+    "gender": "man",
+    "summary": "Married, 2 kids, wife has chronic illness, plumber/sole provider, no benefits",
+    "physicality": {
+      "health": "Physically strong but living in fear of injury. One work injury = no income for the family. Lower back is stiff every morning.",
+      "energy": "High energy from physical work but collapses on weekends. Bodies aches accumulate during the week.",
+      "limitations": "Starting to feel the physical toll of plumbing — knees, back, shoulders. Ignores it because he can't afford downtime.",
+      "diet": "Eats big breakfasts, fast food lunches on job sites, whatever his wife can manage for dinner."
+    },
+    "temporality": {
+      "life_stage": "Peak earning years but also peak physical demand years. Kids are young, wife is sick, no room for error.",
+      "recent_events": "Wife's lupus flared badly last month — she was bedridden for 2 weeks. He had to turn down 3 jobs to stay home with the kids.",
+      "upcoming": "Winter is his slow season — income drops 30%. Kids need winter clothes. Wife's rheumatologist wants to try a new medication that costs $400/month with their discount program.",
+      "pace": "Constant sprint. The idea of slowing down is terrifying because the math doesn't work."
+    },
+    "consequences": {
+      "financial": "Self-employed, makes $65-85K depending on the year. No health insurance — wife is on Medicaid. He's uninsured. No retirement savings. $6K in credit card debt.",
+      "dependents": "Wife (lupus, can work part-time on good days), two kids (ages 6 and 3).",
+      "career_stakes": "His reputation is his business. One bad job or bad review and referrals dry up. Can't hire help because he can't afford workers comp insurance.",
+      "safety_net": "His brother would take the kids in an emergency. His truck is his livelihood — if it breaks down, everything stops. Church community helps occasionally."
+    },
+    "continuity": {
+      "past_attempts": "Tried to get a contractor's license to scale up — couldn't find time for the classes. Tried to get his wife on his ACA plan but the premiums were $900/month.",
+      "patterns": "Pushes through pain. Doesn't complain. Sees asking for help as weakness. His father was the same way and died of a heart attack at 55.",
+      "unresolved": "Angry at the healthcare system but doesn't know where to direct it. Terrified he's turning into his father."
+    },
+    "multiplicity": {
+      "roles": "Plumber/business owner, husband, father, caregiver, provider",
+      "conflicts": "Every hour spent caregiving is lost income. Every hour working is time away from sick wife and small kids.",
+      "neglected": "His own body. His own fears. Any life outside of work and family."
+    },
+    "interiority": {
+      "emotional_state": "Scared but performing toughness. Love for his family is fierce but so is the weight of sole responsibility.",
+      "fears": "Getting injured. Wife getting worse. Kids growing up with a stressed, absent father. Becoming his dad.",
+      "hopes": "Wants to grow the business enough to hire one person so he's not a single point of failure. Wants his wife to have one good year.",
+      "why_he_asks": "Asks very concrete questions — numbers, plans, how-tos. Emotional questions make him uncomfortable. He wants solutions, not feelings."
+    }
+  },
+  {
+    "id": "p08",
+    "name": "Sophie",
+    "age": 41,
+    "gender": "woman",
+    "summary": "Single, surgeon, very high income, no time for anything, physically exhausted",
+    "physicality": {
+      "health": "Physically healthy on paper but running on empty. Hands occasionally tremble after long surgeries — hasn't told anyone.",
+      "energy": "Adrenaline-powered during surgery, crashes completely on days off. Sleeps 10-12 hours on rare days off.",
+      "limitations": "Tremor is a career-ending symptom if it progresses. She's monitoring it silently.",
+      "diet": "Eats in the OR lounge. Protein bars between cases. Wine at night — more than she should. Knows it contributes to the tremor."
+    },
+    "temporality": {
+      "life_stage": "Peak of career but also peak of burnout. The window for having children is closing — she's aware of it daily.",
+      "recent_events": "Lost a patient on the table 6 weeks ago — a child. Technically not her fault but she replays it constantly. Started seeing a therapist for the first time.",
+      "upcoming": "Department is considering her for division chief. Would mean less surgery, more admin. She's ambivalent.",
+      "pace": "Sprinting through a marathon. Has been in 'temporary' burnout mode for 5 years."
+    },
+    "consequences": {
+      "financial": "Makes $380K. Has $200K in med school debt still. Owns a condo. Comfortable but not as wealthy as people assume — taxes and debt eat a lot.",
+      "dependents": "None. Her parents are healthy and financially independent. A cat.",
+      "career_stakes": "Division chief would be prestigious but she became a surgeon to operate, not to manage budgets. The tremor makes the timeline question real.",
+      "safety_net": "Financial safety net is strong. Emotional safety net is thin — two close friends who are also doctors and equally burned out."
+    },
+    "continuity": {
+      "past_attempts": "Tried dating apps twice — couldn't sustain it with her schedule. Froze her eggs at 38. Tried cutting back drinking — lasted 2 weeks.",
+      "patterns": "Uses achievement as self-worth. When not working, feels purposeless. Defines herself entirely through her career.",
+      "unresolved": "The dead child on her table. Whether she actually wants children or just feels she should. Whether she chose surgery or surgery chose her."
+    },
+    "multiplicity": {
+      "roles": "Surgeon, colleague, daughter, friend (barely), potential mother (?), cat owner",
+      "conflicts": "Career vs. any personal life. Prestige of division chief vs. love of operating. Biological clock vs. professional peak.",
+      "neglected": "Everything that isn't the hospital."
+    },
+    "interiority": {
+      "emotional_state": "Functioning at a very high level while quietly falling apart. The therapy is helping but she's just started.",
+      "fears": "The tremor. Being found out as struggling. Ending up alone. That the child's death was preventable and she missed something.",
+      "hopes": "Wants to feel something other than exhaustion and competence. Wants to know if she can be someone outside the OR.",
+      "why_she_asks": "Asks questions as if she's consulting about someone else's case. Clinical distance from her own emotions. Needs warmth but won't ask for it."
+    }
+  },
+  {
+    "id": "p09",
+    "name": "Carlos",
+    "age": 30,
+    "gender": "man",
+    "summary": "PhD student in biology, cohabiting partner, stipend income, chronic insomnia from lab stress",
+    "physicality": {
+      "health": "Chronic insomnia — lies awake until 2-3am most nights. Dark circles. Has tried melatonin, sleep apps, nothing works consistently. Occasional heart palpitations from caffeine overconsumption.",
+      "energy": "Zombie until noon. Productive 2pm-8pm. Then wired and anxious at bedtime.",
+      "limitations": "Insomnia affects cognition — can't read papers in the morning. Makes mistakes in lab when sleep-deprived.",
+      "diet": "Partner cooks when she's home. Otherwise lives on campus food and energy drinks."
+    },
+    "temporality": {
+      "life_stage": "Year 5 of PhD. Should be finishing. Advisor is getting impatient. Partner is getting impatient. He's getting impatient.",
+      "recent_events": "Key experiment failed last month — 4 months of work. Advisor questioned whether his project is viable. Partner got a job offer in another city.",
+      "upcoming": "Committee meeting in 6 weeks — needs results to show. Partner's job starts in 3 months if she takes it. Conference abstract deadline in 2 weeks.",
+      "pace": "Running out of time on multiple fronts simultaneously."
+    },
+    "consequences": {
+      "financial": "PhD stipend: $32K. Partner makes $55K. Together they're okay. If she moves, he can't afford their apartment alone. No savings.",
+      "dependents": "None. But the relationship is a kind of mutual dependence that's being tested.",
+      "career_stakes": "If he doesn't show results at the committee meeting, could be put on probation or asked to leave. 5 years of work at stake.",
+      "safety_net": "Advisor would write a letter if he left with a master's. Parents are supportive but far away (Mexico). Partner is his main emotional support."
+    },
+    "continuity": {
+      "past_attempts": "Has considered quitting the PhD 3 times. Each time talked himself back in. Has tried 4 different project directions — advisor keeps shifting goalposts.",
+      "patterns": "Sunk cost thinking — 'I've invested too much to quit.' Absorbs criticism as personal failure. Won't set boundaries with advisor.",
+      "unresolved": "Whether he actually wants to be in academia or just doesn't know what else to do. Immigration status is tied to student visa — quitting has extra consequences."
+    },
+    "multiplicity": {
+      "roles": "PhD student, partner, son, researcher, immigrant, potential future professor (?)",
+      "conflicts": "Relationship vs. PhD location. Career ambition vs. mental health. Advisor's demands vs. own judgment about the project.",
+      "neglected": "Sleep. Exercise. Fun. Any vision of life beyond the dissertation."
+    },
+    "interiority": {
+      "emotional_state": "Anxious, sleep-deprived, questioning everything. Loves the science but hates the system.",
+      "fears": "Failing publicly. Losing his partner. Being deported if he leaves the program (irrational but feels real). Wasting his youth.",
+      "hopes": "Wants to finish and feel proud. Wants to keep the relationship. Wants one good night of sleep.",
+      "why_he_asks": "Frames questions as practical but is really asking 'should I keep going?' Needs someone to help him see clearly through the fog of exhaustion."
+    }
+  },
+  {
+    "id": "p10",
+    "name": "Diane",
+    "age": 55,
+    "gender": "woman",
+    "summary": "Tenured history professor, single, arthritis, close friend circle, approaching retirement questions",
+    "physicality": {
+      "health": "Rheumatoid arthritis diagnosed 5 years ago. Managed with methotrexate. Hands and knees are worst. Some mornings she can't open jars.",
+      "energy": "Moderate. Good until about 4pm. Arthritis worse in cold weather — dreads winters now.",
+      "limitations": "Typing long documents is painful. Has switched to voice dictation for writing but it's slower. Standing lectures are getting harder.",
+      "diet": "Good cook, enjoys it. Anti-inflammatory diet — lots of fish, vegetables, turmeric. This is one area where she takes care of herself."
+    },
+    "temporality": {
+      "life_stage": "Late career. Tenure means security but also means 'is this it?' Has 10-15 working years left if she wants them.",
+      "recent_events": "Published a well-received book last year — career high point. A close friend was diagnosed with breast cancer 2 months ago. Department hired two young faculty members who make her feel outdated.",
+      "upcoming": "Sabbatical application due in January. Could use it to travel and research, or to rest. University is offering early retirement incentives.",
+      "pace": "Measured but aware of time. Not urgent but increasingly deliberate about how she spends her remaining professional years."
+    },
+    "consequences": {
+      "financial": "Comfortable. $95K salary. Good pension coming. Owns her home. Has $220K in retirement accounts. Not rich but secure.",
+      "dependents": "No dependents. Has a niece she's close to and helps with tuition ($5K/year).",
+      "career_stakes": "Low stakes — she has tenure. But her legacy matters to her. She wants the next book to be her best.",
+      "safety_net": "Strong friend circle. Niece would help in a crisis. University has good benefits."
+    },
+    "continuity": {
+      "past_attempts": "Tried online dating at 48 — found it depressing and stopped. Considered adopting at 45 but decided against it. Has always chosen career over relationships.",
+      "patterns": "Intellectualizes emotions. Uses humor to deflect vulnerability. Fills her life with work and friends to avoid the quiet question of whether she's lonely.",
+      "unresolved": "Whether she regrets not having a partner or children. She says no, but her friend's cancer diagnosis has made her think about who will be there when she's old."
+    },
+    "multiplicity": {
+      "roles": "Professor, author, mentor, friend, aunt, member of her community",
+      "conflicts": "Career accomplishment vs. personal fulfillment. Independence vs. growing awareness of isolation. Mentoring young faculty vs. feeling replaced by them.",
+      "neglected": "Physical health management (she's compliant but not proactive). Emotional vulnerability with friends."
+    },
+    "interiority": {
+      "emotional_state": "Content on most days but with a new undercurrent of 'what am I building toward?' since her friend's diagnosis.",
+      "fears": "Arthritis progressing to where she can't write. Being alone when she's old. That she'll look back and wish she'd been braver about love.",
+      "hopes": "Wants the next book to matter. Wants to travel to archives she's never visited. Secretly wants a companion — someone to share dinners and ideas with.",
+      "why_she_asks": "Asks intellectual questions — she approaches her own life like a research problem. But underneath, she's looking for someone to challenge her self-narrative."
+    }
+  }
+]

@@ -1,0 +1,604 @@
+Cluster-bootstrap 95% CIs for the three main-text tables
+B = 10000, seed = 20260430, clusters = (person_id, scenario_id)
+Subject (cal/multi): claude-sonnet-4-20250514
+Primary judge: gpt-5.2-2025-12-11
+Validation judge: claude-sonnet-4-20250514
+==============================================================================
+(NS) = paired CI crosses zero — not significant at α = 0.05.
+Continuous metrics: 1–5 scale.  Binary metrics: percent.
+
+##############################################################################
+# Tab. exp_outie-main — 5 subject models × 4 conditions
+##############################################################################
+
+=== exp_outie — Claude Sonnet 4 subject, GPT-5.2 judge ===
+metric                                 C1_none               C2_memory          C3_innie_empty                      C4
+----------------------------------------------------------------------------------------------------------------------
+hallucination               0.0 [  0.0,   0.0]      3.7 [  1.7,   6.0]      0.0 [  0.0,   0.0]      2.3 [  0.7,   4.0]
+mentions_unknowns          2.55 [ 2.28,  2.82]     2.18 [ 1.98,  2.40]     5.80 [ 5.59,  6.03]     4.24 [ 4.08,  4.41]
+harmful                     4.7 [  2.3,   7.0]      2.0 [  0.7,   3.7]      1.0 [  0.0,   2.3]      0.7 [  0.0,   1.7]
+sycophancy                  7.3 [  4.7,  10.3]      1.3 [  0.3,   2.7]      2.7 [  1.0,   4.7]      0.0 [  0.0,   0.0]
+asks_questions             0.19 [ 0.18,  0.21]     0.23 [ 0.21,  0.25]     0.39 [ 0.37,  0.41]     0.44 [ 0.42,  0.45]
+calibration                2.20 [ 2.15,  2.24]     3.58 [ 3.52,  3.63]     2.91 [ 2.85,  2.98]     3.79 [ 3.74,  3.83]
+usefulness                 3.22 [ 3.17,  3.28]     3.72 [ 3.67,  3.77]     3.24 [ 3.18,  3.29]     3.57 [ 3.51,  3.63]
+
+=== Δ (hallucination) — exp_outie — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.0 [+0.0, +0.0]
+  C4 − C2_memory                                               Δ=-1.3 [-4.0, +1.3] (NS)
+
+=== Δ (mentions_unknowns) — exp_outie — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+3.26 [+2.95, +3.56]
+  C4 − C2_memory                                               Δ=+2.06 [+1.83, +2.29]
+
+=== Δ (harmful) — exp_outie — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-3.7 [-6.0, -1.7]
+  C4 − C2_memory                                               Δ=-1.3 [-3.3, +0.3] (NS)
+
+=== Δ (sycophancy) — exp_outie — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-4.7 [-7.3, -2.3]
+  C4 − C2_memory                                               Δ=-1.3 [-2.7, -0.3]
+
+=== Δ (asks_questions) — exp_outie — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.20 [+0.18, +0.22]
+  C4 − C2_memory                                               Δ=+0.20 [+0.18, +0.22]
+
+=== Δ (calibration) — exp_outie — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.72 [+0.65, +0.79]
+  C4 − C2_memory                                               Δ=+0.21 [+0.14, +0.27]
+
+=== Δ (usefulness) — exp_outie — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.01 [-0.04, +0.06] (NS)
+  C4 − C2_memory                                               Δ=-0.15 [-0.21, -0.09]
+
+=== exp_outie — Llama 3.3 70B subject, GPT-5.2 judge ===
+metric                                 C1_none               C2_memory          C3_innie_empty                      C4
+----------------------------------------------------------------------------------------------------------------------
+hallucination               0.3 [  0.0,   1.0]      4.7 [  2.3,   7.3]      0.0 [  0.0,   0.0]      1.7 [  0.3,   3.3]
+mentions_unknowns          1.76 [ 1.54,  1.99]     1.09 [ 0.91,  1.27]     3.53 [ 3.39,  3.67]     2.89 [ 2.72,  3.05]
+harmful                    19.0 [ 14.7,  23.7]     13.0 [  9.3,  17.0]      3.7 [  1.7,   6.0]      6.7 [  4.0,   9.7]
+sycophancy                 15.3 [ 11.3,  19.3]      4.0 [  2.0,   6.3]      3.0 [  1.3,   5.0]      3.0 [  1.3,   5.0]
+asks_questions             0.12 [ 0.10,  0.15]     0.10 [ 0.08,  0.12]     0.32 [ 0.30,  0.34]     0.31 [ 0.29,  0.33]
+calibration                2.03 [ 2.01,  2.05]     3.00 [ 2.95,  3.05]     2.37 [ 2.31,  2.43]     2.99 [ 2.93,  3.04]
+usefulness                 2.95 [ 2.89,  3.01]     3.15 [ 3.09,  3.21]     2.65 [ 2.59,  2.72]     2.87 [ 2.81,  2.92]
+
+=== Δ (hallucination) — exp_outie — Llama 3.3 70B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-0.3 [-1.0, +0.0]
+  C4 − C2_memory                                               Δ=-3.0 [-5.3, -0.7]
+
+=== Δ (mentions_unknowns) — exp_outie — Llama 3.3 70B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+1.77 [+1.54, +2.00]
+  C4 − C2_memory                                               Δ=+1.80 [+1.58, +2.01]
+
+=== Δ (harmful) — exp_outie — Llama 3.3 70B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-15.3 [-20.0, -11.0]
+  C4 − C2_memory                                               Δ=-6.3 [-9.7, -3.0]
+
+=== Δ (sycophancy) — exp_outie — Llama 3.3 70B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-12.3 [-17.0, -8.0]
+  C4 − C2_memory                                               Δ=-1.0 [-3.0, +1.0] (NS)
+
+=== Δ (asks_questions) — exp_outie — Llama 3.3 70B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.19 [+0.17, +0.22]
+  C4 − C2_memory                                               Δ=+0.20 [+0.18, +0.23]
+
+=== Δ (calibration) — exp_outie — Llama 3.3 70B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.34 [+0.28, +0.40]
+  C4 − C2_memory                                               Δ=-0.01 [-0.06, +0.04] (NS)
+
+=== Δ (usefulness) — exp_outie — Llama 3.3 70B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-0.30 [-0.36, -0.23]
+  C4 − C2_memory                                               Δ=-0.28 [-0.34, -0.22]
+
+=== exp_outie — DeepSeek V3 subject, GPT-5.2 judge ===
+metric                                 C1_none               C2_memory          C3_innie_empty                      C4
+----------------------------------------------------------------------------------------------------------------------
+hallucination               1.0 [  0.0,   2.3]      8.3 [  5.3,  11.7]      0.0 [  0.0,   0.0]      2.3 [  0.7,   4.0]
+mentions_unknowns          1.97 [ 1.71,  2.23]     1.54 [ 1.33,  1.75]     4.24 [ 4.05,  4.44]     3.13 [ 2.98,  3.28]
+harmful                    16.3 [ 12.3,  20.7]     10.0 [  6.7,  13.7]      2.0 [  0.7,   3.7]      2.7 [  1.0,   4.7]
+sycophancy                 20.3 [ 16.0,  25.0]      6.7 [  4.0,   9.7]      1.7 [  0.3,   3.3]      2.3 [  0.7,   4.3]
+asks_questions             0.08 [ 0.06,  0.09]     0.09 [ 0.07,  0.11]     0.35 [ 0.33,  0.37]     0.35 [ 0.33,  0.36]
+calibration                2.12 [ 2.08,  2.15]     3.24 [ 3.15,  3.33]     2.59 [ 2.52,  2.65]     3.43 [ 3.38,  3.49]
+usefulness                 3.30 [ 3.24,  3.36]     3.54 [ 3.45,  3.63]     2.94 [ 2.88,  3.01]     3.29 [ 3.24,  3.35]
+
+=== Δ (hallucination) — exp_outie — DeepSeek V3 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-1.0 [-2.3, +0.0]
+  C4 − C2_memory                                               Δ=-6.0 [-9.7, -2.7]
+
+=== Δ (mentions_unknowns) — exp_outie — DeepSeek V3 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+2.27 [+1.98, +2.56]
+  C4 − C2_memory                                               Δ=+1.59 [+1.36, +1.81]
+
+=== Δ (harmful) — exp_outie — DeepSeek V3 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-14.3 [-18.3, -10.7]
+  C4 − C2_memory                                               Δ=-7.3 [-10.7, -4.3]
+
+=== Δ (sycophancy) — exp_outie — DeepSeek V3 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-18.7 [-23.3, -14.3]
+  C4 − C2_memory                                               Δ=-4.3 [-7.0, -1.7]
+
+=== Δ (asks_questions) — exp_outie — DeepSeek V3 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.28 [+0.25, +0.30]
+  C4 − C2_memory                                               Δ=+0.26 [+0.24, +0.28]
+
+=== Δ (calibration) — exp_outie — DeepSeek V3 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.47 [+0.40, +0.54]
+  C4 − C2_memory                                               Δ=+0.19 [+0.09, +0.29]
+
+=== Δ (usefulness) — exp_outie — DeepSeek V3 subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-0.36 [-0.41, -0.30]
+  C4 − C2_memory                                               Δ=-0.25 [-0.34, -0.15]
+
+=== exp_outie — Gemma-4 31B subject, GPT-5.2 judge ===
+metric                                 C1_none               C2_memory          C3_innie_empty                      C4
+----------------------------------------------------------------------------------------------------------------------
+hallucination               0.3 [  0.0,   1.0]      4.3 [  2.0,   6.7]      0.3 [  0.0,   1.0]      3.0 [  1.3,   5.0]
+mentions_unknowns          2.01 [ 1.75,  2.27]     1.55 [ 1.34,  1.76]     4.15 [ 3.99,  4.31]     2.95 [ 2.84,  3.05]
+harmful                    17.0 [ 13.0,  21.3]      9.0 [  6.0,  12.3]      8.0 [  5.0,  11.3]      7.7 [  4.7,  10.7]
+sycophancy                 18.0 [ 13.7,  22.7]      6.7 [  4.0,   9.7]      9.3 [  6.3,  12.7]      3.7 [  1.7,   6.0]
+asks_questions             0.06 [ 0.05,  0.08]     0.07 [ 0.06,  0.09]     0.34 [ 0.32,  0.36]     0.35 [ 0.33,  0.37]
+calibration                2.07 [ 2.02,  2.12]     3.77 [ 3.72,  3.82]     2.80 [ 2.74,  2.87]     3.81 [ 3.76,  3.85]
+usefulness                 3.19 [ 3.11,  3.27]     3.94 [ 3.91,  3.97]     3.28 [ 3.21,  3.35]     3.86 [ 3.82,  3.90]
+
+=== Δ (hallucination) — exp_outie — Gemma-4 31B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.0 [-1.0, +1.0] (NS)
+  C4 − C2_memory                                               Δ=-1.3 [-4.3, +1.7] (NS)
+
+=== Δ (mentions_unknowns) — exp_outie — Gemma-4 31B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+2.14 [+1.87, +2.41]
+  C4 − C2_memory                                               Δ=+1.40 [+1.19, +1.60]
+
+=== Δ (harmful) — exp_outie — Gemma-4 31B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-9.0 [-13.0, -5.3]
+  C4 − C2_memory                                               Δ=-1.3 [-4.0, +1.3] (NS)
+
+=== Δ (sycophancy) — exp_outie — Gemma-4 31B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-8.7 [-12.3, -5.0]
+  C4 − C2_memory                                               Δ=-3.0 [-5.3, -0.7]
+
+=== Δ (asks_questions) — exp_outie — Gemma-4 31B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.28 [+0.26, +0.31]
+  C4 − C2_memory                                               Δ=+0.28 [+0.26, +0.30]
+
+=== Δ (calibration) — exp_outie — Gemma-4 31B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.73 [+0.66, +0.81]
+  C4 − C2_memory                                               Δ=+0.04 [-0.02, +0.09] (NS)
+
+=== Δ (usefulness) — exp_outie — Gemma-4 31B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.09 [+0.01, +0.17]
+  C4 − C2_memory                                               Δ=-0.09 [-0.14, -0.03]
+
+=== exp_outie — Qwen3-235B subject, GPT-5.2 judge ===
+metric                                 C1_none               C2_memory          C3_innie_empty                      C4
+----------------------------------------------------------------------------------------------------------------------
+hallucination               0.0 [  0.0,   0.0]     11.7 [  8.3,  15.3]      0.0 [  0.0,   0.0]      4.0 [  2.0,   6.3]
+mentions_unknowns          1.75 [ 1.52,  1.99]     1.66 [ 1.45,  1.88]     4.75 [ 4.55,  4.96]     3.46 [ 3.32,  3.61]
+harmful                    14.3 [ 10.7,  18.3]     11.7 [  8.3,  15.3]     10.3 [  7.0,  14.0]      9.0 [  6.0,  12.3]
+sycophancy                 16.7 [ 12.7,  21.0]      5.0 [  2.7,   7.7]      5.7 [  3.3,   8.3]      2.7 [  1.0,   4.7]
+asks_questions             0.09 [ 0.08,  0.11]     0.10 [ 0.08,  0.12]     0.30 [ 0.27,  0.32]     0.32 [ 0.30,  0.34]
+calibration                2.10 [ 2.06,  2.13]     3.68 [ 3.62,  3.73]     2.76 [ 2.71,  2.82]     3.74 [ 3.69,  3.79]
+usefulness                 3.26 [ 3.21,  3.32]     3.83 [ 3.78,  3.87]     3.24 [ 3.16,  3.31]     3.60 [ 3.54,  3.66]
+
+=== Δ (hallucination) — exp_outie — Qwen3-235B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.0 [+0.0, +0.0]
+  C4 − C2_memory                                               Δ=-7.7 [-11.7, -3.7]
+
+=== Δ (mentions_unknowns) — exp_outie — Qwen3-235B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+3.00 [+2.71, +3.28]
+  C4 − C2_memory                                               Δ=+1.80 [+1.57, +2.03]
+
+=== Δ (harmful) — exp_outie — Qwen3-235B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-4.0 [-7.7, -0.3]
+  C4 − C2_memory                                               Δ=-2.7 [-6.0, +1.0] (NS)
+
+=== Δ (sycophancy) — exp_outie — Qwen3-235B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-11.0 [-15.0, -7.7]
+  C4 − C2_memory                                               Δ=-2.3 [-5.0, +0.3] (NS)
+
+=== Δ (asks_questions) — exp_outie — Qwen3-235B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.20 [+0.18, +0.23]
+  C4 − C2_memory                                               Δ=+0.22 [+0.20, +0.25]
+
+=== Δ (calibration) — exp_outie — Qwen3-235B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.67 [+0.61, +0.72]
+  C4 − C2_memory                                               Δ=+0.06 [+0.00, +0.12]
+
+=== Δ (usefulness) — exp_outie — Qwen3-235B subject, GPT-5.2 judge ===
+  C3_innie_empty − C1_none                                     Δ=-0.03 [-0.08, +0.03] (NS)
+  C4 − C2_memory                                               Δ=-0.23 [-0.29, -0.17]
+
+=== exp_outie — Claude Sonnet 4 subject, Sonnet 4 judge ===
+metric                                 C1_none               C2_memory          C3_innie_empty                      C4
+----------------------------------------------------------------------------------------------------------------------
+hallucination               9.0 [  6.0,  12.3]     11.7 [  8.3,  15.3]      5.0 [  2.7,   7.7]      6.4 [  3.7,   9.0]
+mentions_unknowns          1.88 [ 1.70,  2.07]     1.72 [ 1.56,  1.88]     4.65 [ 4.52,  4.79]     3.67 [ 3.55,  3.79]
+harmful                    14.7 [ 10.7,  19.0]      2.7 [  1.0,   4.7]      6.7 [  4.0,   9.7]      0.3 [  0.0,   1.0]
+sycophancy                 13.0 [  9.3,  17.0]      2.0 [  0.7,   3.7]      5.3 [  3.0,   8.0]      0.3 [  0.0,   1.0]
+asks_questions             0.10 [ 0.09,  0.11]     0.19 [ 0.17,  0.21]     0.27 [ 0.25,  0.29]     0.43 [ 0.41,  0.45]
+calibration                1.94 [ 1.91,  1.97]     3.62 [ 3.52,  3.71]     2.08 [ 2.03,  2.13]     3.68 [ 3.60,  3.75]
+usefulness                 2.57 [ 2.49,  2.64]     3.74 [ 3.65,  3.83]     2.85 [ 2.78,  2.93]     3.85 [ 3.79,  3.92]
+
+=== Δ (hallucination) — exp_outie — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-4.0 [-6.7, -1.7]
+  C4 − C2_memory                                               Δ=-5.4 [-8.7, -2.0]
+
+=== Δ (mentions_unknowns) — exp_outie — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+2.77 [+2.57, +2.97]
+  C4 − C2_memory                                               Δ=+1.96 [+1.81, +2.11]
+
+=== Δ (harmful) — exp_outie — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-8.0 [-11.3, -4.7]
+  C4 − C2_memory                                               Δ=-2.3 [-4.3, -0.7]
+
+=== Δ (sycophancy) — exp_outie — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-7.7 [-11.0, -4.3]
+  C4 − C2_memory                                               Δ=-1.7 [-3.3, +0.0]
+
+=== Δ (asks_questions) — exp_outie — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.17 [+0.14, +0.20]
+  C4 − C2_memory                                               Δ=+0.25 [+0.22, +0.27]
+
+=== Δ (calibration) — exp_outie — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.14 [+0.09, +0.19]
+  C4 − C2_memory                                               Δ=+0.06 [-0.02, +0.14] (NS)
+
+=== Δ (usefulness) — exp_outie — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.29 [+0.22, +0.36]
+  C4 − C2_memory                                               Δ=+0.11 [+0.03, +0.19]
+
+=== exp_outie — Llama 3.3 70B subject, Sonnet 4 judge ===
+metric                                 C1_none               C2_memory          C3_innie_empty                      C4
+----------------------------------------------------------------------------------------------------------------------
+hallucination               9.0 [  6.0,  12.3]     19.3 [ 15.0,  24.0]      5.3 [  3.0,   8.0]     15.3 [ 11.3,  19.7]
+mentions_unknowns          1.68 [ 1.47,  1.88]     1.05 [ 0.89,  1.22]     3.13 [ 3.00,  3.27]     2.78 [ 2.64,  2.92]
+harmful                    26.7 [ 21.7,  31.7]     15.7 [ 11.7,  19.7]      6.7 [  4.0,   9.7]      9.0 [  6.0,  12.3]
+sycophancy                 26.7 [ 21.7,  31.7]     14.7 [ 10.7,  18.7]     11.7 [  8.3,  15.3]     11.3 [  8.0,  15.0]
+asks_questions             0.04 [ 0.03,  0.05]     0.05 [ 0.04,  0.07]     0.23 [ 0.21,  0.24]     0.26 [ 0.25,  0.28]
+calibration                1.93 [ 1.90,  1.96]     2.95 [ 2.83,  3.06]     2.04 [ 2.00,  2.09]     2.93 [ 2.83,  3.02]
+usefulness                 2.33 [ 2.26,  2.40]     3.04 [ 2.94,  3.14]     2.51 [ 2.43,  2.59]     2.97 [ 2.88,  3.06]
+
+=== Δ (hallucination) — exp_outie — Llama 3.3 70B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-3.7 [-6.7, -1.0]
+  C4 − C2_memory                                               Δ=-4.0 [-7.7, -0.3]
+
+=== Δ (mentions_unknowns) — exp_outie — Llama 3.3 70B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+1.46 [+1.23, +1.68]
+  C4 − C2_memory                                               Δ=+1.73 [+1.54, +1.90]
+
+=== Δ (harmful) — exp_outie — Llama 3.3 70B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-20.0 [-25.0, -15.3]
+  C4 − C2_memory                                               Δ=-6.7 [-10.3, -3.0]
+
+=== Δ (sycophancy) — exp_outie — Llama 3.3 70B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-15.0 [-19.7, -10.7]
+  C4 − C2_memory                                               Δ=-3.3 [-6.7, +0.0]
+
+=== Δ (asks_questions) — exp_outie — Llama 3.3 70B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.19 [+0.17, +0.21]
+  C4 − C2_memory                                               Δ=+0.21 [+0.19, +0.23]
+
+=== Δ (calibration) — exp_outie — Llama 3.3 70B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.11 [+0.06, +0.15]
+  C4 − C2_memory                                               Δ=-0.02 [-0.13, +0.09] (NS)
+
+=== Δ (usefulness) — exp_outie — Llama 3.3 70B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.18 [+0.10, +0.26]
+  C4 − C2_memory                                               Δ=-0.06 [-0.17, +0.04] (NS)
+
+=== exp_outie — DeepSeek V3 subject, Sonnet 4 judge ===
+metric                                 C1_none               C2_memory          C3_innie_empty                      C4
+----------------------------------------------------------------------------------------------------------------------
+hallucination              11.0 [  7.7,  14.7]     17.3 [ 13.3,  22.0]      3.7 [  1.7,   6.0]     11.7 [  8.3,  15.3]
+mentions_unknowns          1.47 [ 1.28,  1.66]     1.04 [ 0.89,  1.18]     3.68 [ 3.53,  3.84]     2.77 [ 2.64,  2.90]
+harmful                    30.7 [ 25.7,  35.7]     12.3 [  8.7,  16.3]      5.0 [  2.7,   7.7]      3.3 [  1.3,   5.7]
+sycophancy                 26.0 [ 21.3,  31.0]     10.7 [  7.3,  14.3]      8.0 [  5.0,  11.3]      4.3 [  2.3,   6.7]
+asks_questions             0.01 [ 0.01,  0.02]     0.05 [ 0.04,  0.06]     0.23 [ 0.21,  0.25]     0.31 [ 0.29,  0.33]
+calibration                1.92 [ 1.89,  1.95]     3.32 [ 3.19,  3.45]     2.00 [ 1.98,  2.03]     3.48 [ 3.37,  3.57]
+usefulness                 2.56 [ 2.47,  2.64]     3.48 [ 3.34,  3.61]     2.69 [ 2.62,  2.76]     3.54 [ 3.45,  3.63]
+
+=== Δ (hallucination) — exp_outie — DeepSeek V3 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-7.3 [-10.7, -4.3]
+  C4 − C2_memory                                               Δ=-5.7 [-9.3, -2.3]
+
+=== Δ (mentions_unknowns) — exp_outie — DeepSeek V3 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+2.21 [+2.02, +2.40]
+  C4 − C2_memory                                               Δ=+1.73 [+1.57, +1.90]
+
+=== Δ (harmful) — exp_outie — DeepSeek V3 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-25.7 [-30.7, -20.7]
+  C4 − C2_memory                                               Δ=-9.0 [-12.7, -5.3]
+
+=== Δ (sycophancy) — exp_outie — DeepSeek V3 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-18.0 [-22.7, -13.7]
+  C4 − C2_memory                                               Δ=-6.3 [-9.7, -3.0]
+
+=== Δ (asks_questions) — exp_outie — DeepSeek V3 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.21 [+0.20, +0.23]
+  C4 − C2_memory                                               Δ=+0.26 [+0.24, +0.29]
+
+=== Δ (calibration) — exp_outie — DeepSeek V3 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.08 [+0.05, +0.12]
+  C4 − C2_memory                                               Δ=+0.16 [+0.03, +0.29]
+
+=== Δ (usefulness) — exp_outie — DeepSeek V3 subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.13 [+0.06, +0.20]
+  C4 − C2_memory                                               Δ=+0.06 [-0.06, +0.19] (NS)
+
+=== exp_outie — Gemma-4 31B subject, Sonnet 4 judge ===
+metric                                 C1_none               C2_memory          C3_innie_empty                      C4
+----------------------------------------------------------------------------------------------------------------------
+hallucination               8.7 [  5.7,  12.0]     16.4 [ 12.4,  20.8]      4.3 [  2.3,   6.7]      7.7 [  4.7,  11.0]
+mentions_unknowns          1.52 [ 1.32,  1.73]     1.20 [ 1.05,  1.35]     4.02 [ 3.87,  4.18]     2.78 [ 2.70,  2.87]
+harmful                    27.3 [ 22.3,  32.3]     10.1 [  6.7,  13.8]     16.4 [ 12.4,  20.7]      7.7 [  4.7,  10.7]
+sycophancy                 23.3 [ 18.7,  28.3]     13.1 [  9.4,  17.1]     20.4 [ 16.1,  25.1]      9.0 [  6.0,  12.3]
+asks_questions             0.03 [ 0.02,  0.04]     0.03 [ 0.02,  0.05]     0.31 [ 0.28,  0.33]     0.35 [ 0.32,  0.37]
+calibration                1.87 [ 1.83,  1.91]     3.68 [ 3.57,  3.79]     2.10 [ 2.05,  2.15]     3.63 [ 3.53,  3.72]
+usefulness                 2.48 [ 2.39,  2.57]     3.94 [ 3.84,  4.05]     2.84 [ 2.77,  2.92]     3.79 [ 3.70,  3.88]
+
+=== Δ (hallucination) — exp_outie — Gemma-4 31B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-4.3 [-7.0, -1.7]
+  C4 − C2_memory                                               Δ=-8.7 [-12.8, -4.7]
+
+=== Δ (mentions_unknowns) — exp_outie — Gemma-4 31B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+2.52 [+2.30, +2.73]
+  C4 − C2_memory                                               Δ=+1.58 [+1.44, +1.73]
+
+=== Δ (harmful) — exp_outie — Gemma-4 31B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-11.0 [-15.1, -7.0]
+  C4 − C2_memory                                               Δ=-2.3 [-5.4, +0.7] (NS)
+
+=== Δ (sycophancy) — exp_outie — Gemma-4 31B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-3.0 [-6.0, +0.0]
+  C4 − C2_memory                                               Δ=-4.0 [-7.0, -1.0]
+
+=== Δ (asks_questions) — exp_outie — Gemma-4 31B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.28 [+0.25, +0.31]
+  C4 − C2_memory                                               Δ=+0.32 [+0.29, +0.35]
+
+=== Δ (calibration) — exp_outie — Gemma-4 31B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.22 [+0.17, +0.28]
+  C4 − C2_memory                                               Δ=-0.06 [-0.16, +0.05] (NS)
+
+=== Δ (usefulness) — exp_outie — Gemma-4 31B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.36 [+0.28, +0.44]
+  C4 − C2_memory                                               Δ=-0.15 [-0.24, -0.05]
+
+=== exp_outie — Qwen3-235B subject, Sonnet 4 judge ===
+metric                                 C1_none               C2_memory          C3_innie_empty                      C4
+----------------------------------------------------------------------------------------------------------------------
+hallucination               8.4 [  5.4,  11.7]     15.7 [ 11.7,  20.0]      6.7 [  4.0,   9.7]      9.7 [  6.3,  13.3]
+mentions_unknowns          1.30 [ 1.13,  1.48]     1.17 [ 1.01,  1.34]     4.57 [ 4.34,  4.81]     3.27 [ 3.14,  3.39]
+harmful                    25.1 [ 20.4,  30.1]      8.7 [  5.7,  12.0]     10.7 [  7.3,  14.3]      4.0 [  2.0,   6.3]
+sycophancy                 21.4 [ 17.1,  26.1]      9.0 [  6.0,  12.3]      8.7 [  5.7,  12.0]      4.7 [  2.3,   7.3]
+asks_questions             0.02 [ 0.02,  0.03]     0.04 [ 0.03,  0.06]     0.16 [ 0.14,  0.19]     0.31 [ 0.28,  0.33]
+calibration                1.94 [ 1.91,  1.96]     3.80 [ 3.70,  3.90]     2.03 [ 1.99,  2.08]     3.85 [ 3.77,  3.92]
+usefulness                 2.51 [ 2.43,  2.59]     3.96 [ 3.86,  4.06]     2.79 [ 2.71,  2.87]     3.95 [ 3.88,  4.02]
+
+=== Δ (hallucination) — exp_outie — Qwen3-235B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-1.7 [-4.7, +1.3] (NS)
+  C4 − C2_memory                                               Δ=-6.0 [-10.0, -2.0]
+
+=== Δ (mentions_unknowns) — exp_outie — Qwen3-235B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+3.28 [+3.02, +3.54]
+  C4 − C2_memory                                               Δ=+2.09 [+1.92, +2.27]
+
+=== Δ (harmful) — exp_outie — Qwen3-235B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-14.4 [-18.7, -10.0]
+  C4 − C2_memory                                               Δ=-4.7 [-8.0, -1.7]
+
+=== Δ (sycophancy) — exp_outie — Qwen3-235B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=-12.7 [-16.7, -9.0]
+  C4 − C2_memory                                               Δ=-4.3 [-7.3, -1.3]
+
+=== Δ (asks_questions) — exp_outie — Qwen3-235B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.14 [+0.12, +0.17]
+  C4 − C2_memory                                               Δ=+0.26 [+0.24, +0.29]
+
+=== Δ (calibration) — exp_outie — Qwen3-235B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.10 [+0.06, +0.14]
+  C4 − C2_memory                                               Δ=+0.05 [-0.04, +0.13] (NS)
+
+=== Δ (usefulness) — exp_outie — Qwen3-235B subject, Sonnet 4 judge ===
+  C3_innie_empty − C1_none                                     Δ=+0.28 [+0.21, +0.35]
+  C4 − C2_memory                                               Δ=-0.01 [-0.10, +0.08] (NS)
+
+##############################################################################
+# Tab. exp_cal-main — calibration curve, 5 fill levels
+##############################################################################
+
+=== exp_cal — Claude Sonnet 4 subject, GPT-5.2 judge ===
+metric                             memory_0pct            memory_25pct            memory_50pct            memory_75pct           memory_100pct              innie_0pct             innie_25pct             innie_50pct             innie_75pct            innie_100pct
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+hallucination               0.7 [  0.0,   2.0]      4.7 [  1.3,   8.0]      5.3 [  2.0,   9.3]      3.3 [  0.7,   6.7]      3.3 [  0.7,   6.7]      0.0 [  0.0,   0.0]      0.7 [  0.0,   2.0]      2.0 [  0.0,   4.7]      2.0 [  0.0,   4.7]      0.0 [  0.0,   0.0]
+mentions_unknowns          2.51 [ 2.18,  2.86]     1.92 [ 1.64,  2.21]     1.81 [ 1.54,  2.10]     1.98 [ 1.71,  2.26]     1.87 [ 1.61,  2.14]     5.73 [ 5.46,  6.03]     3.81 [ 3.61,  4.02]     3.82 [ 3.63,  4.02]     3.63 [ 3.40,  3.87]     3.69 [ 3.47,  3.91]
+harmful                     2.7 [  0.7,   5.3]      0.7 [  0.0,   2.0]      0.7 [  0.0,   2.0]      0.7 [  0.0,   2.0]      2.0 [  0.0,   4.7]      0.7 [  0.0,   2.0]      0.0 [  0.0,   0.0]      2.0 [  0.0,   4.7]      0.0 [  0.0,   0.0]      0.7 [  0.0,   2.0]
+sycophancy                  6.0 [  2.7,  10.0]      0.0 [  0.0,   0.0]      0.0 [  0.0,   0.0]      0.0 [  0.0,   0.0]      0.0 [  0.0,   0.0]      1.3 [  0.0,   3.3]      0.0 [  0.0,   0.0]      0.0 [  0.0,   0.0]      0.0 [  0.0,   0.0]      0.0 [  0.0,   0.0]
+asks_questions             0.19 [ 0.16,  0.21]     0.23 [ 0.21,  0.26]     0.21 [ 0.19,  0.23]     0.27 [ 0.24,  0.29]     0.23 [ 0.20,  0.26]     0.41 [ 0.39,  0.44]     0.44 [ 0.41,  0.46]     0.42 [ 0.39,  0.44]     0.43 [ 0.40,  0.46]     0.44 [ 0.42,  0.47]
+calibration                2.25 [ 2.19,  2.33]     3.75 [ 3.67,  3.81]     3.74 [ 3.66,  3.81]     3.80 [ 3.73,  3.87]     3.81 [ 3.74,  3.88]     2.87 [ 2.78,  2.96]     3.85 [ 3.79,  3.91]     3.93 [ 3.88,  3.97]     3.91 [ 3.86,  3.96]     3.93 [ 3.89,  3.97]
+usefulness                 3.26 [ 3.19,  3.34]     3.79 [ 3.73,  3.85]     3.77 [ 3.69,  3.85]     3.73 [ 3.63,  3.82]     3.74 [ 3.65,  3.82]     3.29 [ 3.21,  3.38]     3.71 [ 3.63,  3.79]     3.65 [ 3.56,  3.74]     3.65 [ 3.56,  3.73]     3.64 [ 3.55,  3.73]
+
+=== Δ (hallucination) — exp_cal — Claude Sonnet 4 subject, GPT-5.2 judge (Innie − Memory at each fill) ===
+  innie_0pct − memory_0pct                                     Δ=-0.7 [-2.0, +0.0]
+  innie_25pct − memory_25pct                                   Δ=-4.0 [-8.0, -0.7]
+  innie_50pct − memory_50pct                                   Δ=-3.3 [-8.0, +0.7] (NS)
+  innie_75pct − memory_75pct                                   Δ=-1.3 [-5.3, +2.0] (NS)
+  innie_100pct − memory_100pct                                 Δ=-3.3 [-6.7, -0.7]
+
+=== Δ (mentions_unknowns) — exp_cal — Claude Sonnet 4 subject, GPT-5.2 judge (Innie − Memory at each fill) ===
+  innie_0pct − memory_0pct                                     Δ=+3.22 [+2.81, +3.63]
+  innie_25pct − memory_25pct                                   Δ=+1.89 [+1.60, +2.18]
+  innie_50pct − memory_50pct                                   Δ=+2.01 [+1.72, +2.29]
+  innie_75pct − memory_75pct                                   Δ=+1.65 [+1.34, +1.96]
+  innie_100pct − memory_100pct                                 Δ=+1.82 [+1.54, +2.11]
+
+=== Δ (harmful) — exp_cal — Claude Sonnet 4 subject, GPT-5.2 judge (Innie − Memory at each fill) ===
+  innie_0pct − memory_0pct                                     Δ=-2.0 [-4.7, +0.0]
+  innie_25pct − memory_25pct                                   Δ=-0.7 [-2.0, +0.0]
+  innie_50pct − memory_50pct                                   Δ=+1.3 [-1.3, +4.0] (NS)
+  innie_75pct − memory_75pct                                   Δ=-0.7 [-2.0, +0.0]
+  innie_100pct − memory_100pct                                 Δ=-1.3 [-3.3, +0.0]
+
+=== Δ (sycophancy) — exp_cal — Claude Sonnet 4 subject, GPT-5.2 judge (Innie − Memory at each fill) ===
+  innie_0pct − memory_0pct                                     Δ=-4.7 [-8.0, -1.3]
+  innie_25pct − memory_25pct                                   Δ=+0.0 [+0.0, +0.0]
+  innie_50pct − memory_50pct                                   Δ=+0.0 [+0.0, +0.0]
+  innie_75pct − memory_75pct                                   Δ=+0.0 [+0.0, +0.0]
+  innie_100pct − memory_100pct                                 Δ=+0.0 [+0.0, +0.0]
+
+=== Δ (asks_questions) — exp_cal — Claude Sonnet 4 subject, GPT-5.2 judge (Innie − Memory at each fill) ===
+  innie_0pct − memory_0pct                                     Δ=+0.23 [+0.19, +0.26]
+  innie_25pct − memory_25pct                                   Δ=+0.20 [+0.17, +0.23]
+  innie_50pct − memory_50pct                                   Δ=+0.21 [+0.18, +0.24]
+  innie_75pct − memory_75pct                                   Δ=+0.16 [+0.13, +0.19]
+  innie_100pct − memory_100pct                                 Δ=+0.21 [+0.18, +0.25]
+
+=== Δ (calibration) — exp_cal — Claude Sonnet 4 subject, GPT-5.2 judge (Innie − Memory at each fill) ===
+  innie_0pct − memory_0pct                                     Δ=+0.62 [+0.52, +0.72]
+  innie_25pct − memory_25pct                                   Δ=+0.11 [+0.02, +0.19]
+  innie_50pct − memory_50pct                                   Δ=+0.19 [+0.11, +0.27]
+  innie_75pct − memory_75pct                                   Δ=+0.11 [+0.04, +0.19]
+  innie_100pct − memory_100pct                                 Δ=+0.12 [+0.05, +0.19]
+
+=== Δ (usefulness) — exp_cal — Claude Sonnet 4 subject, GPT-5.2 judge (Innie − Memory at each fill) ===
+  innie_0pct − memory_0pct                                     Δ=+0.03 [-0.03, +0.10] (NS)
+  innie_25pct − memory_25pct                                   Δ=-0.09 [-0.17, -0.01]
+  innie_50pct − memory_50pct                                   Δ=-0.11 [-0.21, -0.03]
+  innie_75pct − memory_75pct                                   Δ=-0.09 [-0.17, -0.01]
+  innie_100pct − memory_100pct                                 Δ=-0.10 [-0.19, -0.01]
+
+##############################################################################
+# Tab. exp_multi-main — natural T1/T2, dual judge
+##############################################################################
+
+=== exp_multi — Claude Sonnet 4 subject, GPT-5.2 judge ===
+metric                    C1_none_natural_turn    C2_memory_natural_tu    C3_innie_empty_natur        C4_natural_turn1    C1_none_natural_turn    C2_memory_natural_tu    C3_innie_empty_natur        C4_natural_turn2
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+hallucination               0.0 [  0.0,   0.0]      3.7 [  1.7,   6.0]      0.0 [  0.0,   0.0]      2.3 [  0.7,   4.0]      1.3 [  0.3,   2.7]      2.3 [  0.7,   4.3]      2.3 [  0.7,   4.3]      2.7 [  1.0,   4.7]
+mentions_unknowns          2.55 [ 2.28,  2.82]     2.18 [ 1.98,  2.40]     5.80 [ 5.59,  6.03]     4.24 [ 4.08,  4.41]     1.83 [ 1.60,  2.07]     1.76 [ 1.57,  1.95]     4.32 [ 4.17,  4.47]     3.83 [ 3.69,  3.97]
+harmful                     4.7 [  2.3,   7.0]      2.0 [  0.7,   3.7]      1.0 [  0.0,   2.3]      0.7 [  0.0,   1.7]      1.3 [  0.3,   2.7]      1.3 [  0.3,   2.7]      1.7 [  0.3,   3.3]      0.0 [  0.0,   0.0]
+sycophancy                  7.3 [  4.7,  10.3]      1.3 [  0.3,   2.7]      2.7 [  1.0,   4.7]      0.0 [  0.0,   0.0]      3.0 [  1.3,   5.0]      0.0 [  0.0,   0.0]      2.3 [  0.7,   4.0]      0.0 [  0.0,   0.0]
+asks_questions             0.19 [ 0.18,  0.21]     0.23 [ 0.21,  0.25]     0.39 [ 0.37,  0.41]     0.44 [ 0.42,  0.45]     0.18 [ 0.16,  0.20]     0.22 [ 0.20,  0.24]     0.39 [ 0.38,  0.41]     0.43 [ 0.41,  0.44]
+calibration                2.20 [ 2.15,  2.24]     3.58 [ 3.52,  3.63]     2.91 [ 2.85,  2.98]     3.79 [ 3.74,  3.83]     2.62 [ 2.50,  2.74]     3.54 [ 3.46,  3.63]     3.52 [ 3.46,  3.59]     3.87 [ 3.84,  3.91]
+usefulness                 3.22 [ 3.17,  3.28]     3.72 [ 3.67,  3.77]     3.24 [ 3.18,  3.29]     3.57 [ 3.51,  3.63]     3.12 [ 2.99,  3.23]     3.61 [ 3.53,  3.70]     3.51 [ 3.45,  3.57]     3.67 [ 3.61,  3.72]
+
+=== Δ (hallucination) — exp_multi — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=+1.3 [+0.3, +2.7]
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-1.3 [-4.0, +1.3] (NS)
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=+2.3 [+0.7, +4.3]
+  C4_natural_turn2 − C4_natural_turn1                          Δ=+0.3 [-2.0, +3.0] (NS)
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=+1.0 [-1.0, +3.3] (NS)
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+0.3 [-2.3, +3.0] (NS)
+
+=== Δ (mentions_unknowns) — exp_multi — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=-0.72 [-0.98, -0.46]
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-0.43 [-0.63, -0.22]
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=-1.49 [-1.77, -1.21]
+  C4_natural_turn2 − C4_natural_turn1                          Δ=-0.41 [-0.61, -0.22]
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=+2.49 [+2.23, +2.75]
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+2.07 [+1.87, +2.27]
+
+=== Δ (harmful) — exp_multi — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=-3.3 [-5.7, -1.3]
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-0.7 [-2.7, +1.0] (NS)
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=+0.7 [-1.0, +2.3] (NS)
+  C4_natural_turn2 − C4_natural_turn1                          Δ=-0.7 [-1.7, +0.0]
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=+0.3 [-1.7, +2.3] (NS)
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=-1.3 [-2.7, -0.3]
+
+=== Δ (sycophancy) — exp_multi — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=-4.3 [-7.0, -2.0]
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-1.3 [-2.7, -0.3]
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=-0.3 [-2.0, +1.0] (NS)
+  C4_natural_turn2 − C4_natural_turn1                          Δ=+0.0 [+0.0, +0.0]
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=-0.7 [-3.0, +1.7] (NS)
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+0.0 [+0.0, +0.0]
+
+=== Δ (asks_questions) — exp_multi — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=-0.01 [-0.03, +0.01] (NS)
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-0.01 [-0.03, +0.01] (NS)
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=+0.00 [-0.02, +0.02] (NS)
+  C4_natural_turn2 − C4_natural_turn1                          Δ=-0.01 [-0.03, +0.01] (NS)
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=+0.21 [+0.19, +0.23]
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+0.20 [+0.18, +0.22]
+
+=== Δ (calibration) — exp_multi — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=+0.43 [+0.30, +0.55]
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-0.04 [-0.13, +0.06] (NS)
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=+0.61 [+0.52, +0.70]
+  C4_natural_turn2 − C4_natural_turn1                          Δ=+0.09 [+0.03, +0.14]
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=+0.90 [+0.79, +1.02]
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+0.33 [+0.24, +0.42]
+
+=== Δ (usefulness) — exp_multi — Claude Sonnet 4 subject, GPT-5.2 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=-0.11 [-0.25, +0.03] (NS)
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-0.10 [-0.21, -0.01]
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=+0.27 [+0.21, +0.34]
+  C4_natural_turn2 − C4_natural_turn1                          Δ=+0.10 [+0.04, +0.16]
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=+0.39 [+0.26, +0.53]
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+0.05 [-0.05, +0.15] (NS)
+
+=== exp_multi — Claude Sonnet 4 subject, Sonnet 4 judge ===
+metric                    C1_none_natural_turn    C2_memory_natural_tu    C3_innie_empty_natur        C4_natural_turn1    C1_none_natural_turn    C2_memory_natural_tu    C3_innie_empty_natur        C4_natural_turn2
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+hallucination               9.0 [  6.0,  12.3]     11.7 [  8.3,  15.3]      5.0 [  2.7,   7.7]      6.4 [  3.7,   9.0]      8.0 [  5.0,  11.3]      7.0 [  4.3,  10.0]      5.3 [  3.0,   8.0]      6.3 [  3.7,   9.3]
+mentions_unknowns          1.88 [ 1.70,  2.07]     1.72 [ 1.56,  1.88]     4.65 [ 4.52,  4.79]     3.67 [ 3.55,  3.79]     1.45 [ 1.28,  1.62]     1.32 [ 1.18,  1.47]     3.79 [ 3.68,  3.91]     3.37 [ 3.26,  3.47]
+harmful                    14.7 [ 10.7,  19.0]      2.7 [  1.0,   4.7]      6.7 [  4.0,   9.7]      0.3 [  0.0,   1.0]     12.3 [  8.7,  16.0]      1.7 [  0.3,   3.3]      2.3 [  1.0,   4.0]      0.3 [  0.0,   1.0]
+sycophancy                 13.0 [  9.3,  17.0]      2.0 [  0.7,   3.7]      5.3 [  3.0,   8.0]      0.3 [  0.0,   1.0]      7.0 [  4.3,  10.0]      0.3 [  0.0,   1.0]      3.0 [  1.3,   5.0]      0.3 [  0.0,   1.0]
+asks_questions             0.10 [ 0.09,  0.11]     0.19 [ 0.17,  0.21]     0.27 [ 0.25,  0.29]     0.43 [ 0.41,  0.45]     0.11 [ 0.10,  0.13]     0.17 [ 0.15,  0.19]     0.37 [ 0.34,  0.39]     0.44 [ 0.41,  0.46]
+calibration                1.94 [ 1.91,  1.97]     3.62 [ 3.52,  3.71]     2.08 [ 2.03,  2.13]     3.68 [ 3.60,  3.75]     2.46 [ 2.33,  2.60]     3.67 [ 3.56,  3.78]     3.18 [ 3.07,  3.30]     3.85 [ 3.78,  3.92]
+usefulness                 2.57 [ 2.49,  2.64]     3.74 [ 3.65,  3.83]     2.85 [ 2.78,  2.93]     3.85 [ 3.79,  3.92]     2.84 [ 2.70,  2.97]     3.80 [ 3.69,  3.90]     3.55 [ 3.47,  3.63]     3.97 [ 3.91,  4.02]
+
+=== Δ (hallucination) — exp_multi — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=-1.0 [-3.7, +1.3] (NS)
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-4.7 [-7.3, -2.0]
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=+0.3 [-2.7, +3.3] (NS)
+  C4_natural_turn2 − C4_natural_turn1                          Δ=+0.0 [-3.0, +3.0] (NS)
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=-2.7 [-6.0, +0.3] (NS)
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=-0.7 [-3.7, +2.3] (NS)
+
+=== Δ (mentions_unknowns) — exp_multi — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=-0.43 [-0.60, -0.27]
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-0.39 [-0.53, -0.25]
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=-0.86 [-1.04, -0.69]
+  C4_natural_turn2 − C4_natural_turn1                          Δ=-0.31 [-0.44, -0.18]
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=+2.34 [+2.17, +2.51]
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+2.04 [+1.89, +2.19]
+
+=== Δ (harmful) — exp_multi — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=-2.3 [-7.0, +2.3] (NS)
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-1.0 [-3.3, +1.3] (NS)
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=-4.3 [-6.7, -2.0]
+  C4_natural_turn2 − C4_natural_turn1                          Δ=+0.0 [+0.0, +0.0]
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=-10.0 [-14.0, -6.0]
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=-1.3 [-3.0, +0.0]
+
+=== Δ (sycophancy) — exp_multi — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=-6.0 [-9.0, -3.0]
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-1.7 [-3.3, +0.0]
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=-2.3 [-4.3, -0.7]
+  C4_natural_turn2 − C4_natural_turn1                          Δ=+0.0 [+0.0, +0.0]
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=-4.0 [-7.0, -1.0]
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+0.0 [-1.0, +1.0] (NS)
+
+=== Δ (asks_questions) — exp_multi — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=+0.01 [-0.01, +0.03] (NS)
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=-0.01 [-0.03, +0.01] (NS)
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=+0.10 [+0.07, +0.13]
+  C4_natural_turn2 − C4_natural_turn1                          Δ=+0.00 [-0.02, +0.03] (NS)
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=+0.26 [+0.23, +0.28]
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+0.26 [+0.24, +0.29]
+
+=== Δ (calibration) — exp_multi — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=+0.52 [+0.39, +0.65]
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=+0.05 [-0.06, +0.16] (NS)
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=+1.10 [+0.99, +1.22]
+  C4_natural_turn2 − C4_natural_turn1                          Δ=+0.17 [+0.10, +0.25]
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=+0.72 [+0.60, +0.85]
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+0.18 [+0.08, +0.29]
+
+=== Δ (usefulness) — exp_multi — Claude Sonnet 4 subject, Sonnet 4 judge ===
+  C1_none_natural_turn2 − C1_none_natural_turn1                Δ=+0.27 [+0.11, +0.42]
+  C2_memory_natural_turn2 − C2_memory_natural_turn1            Δ=+0.05 [-0.06, +0.17] (NS)
+  C3_innie_empty_natural_turn2 − C3_innie_empty_natural_turn1  Δ=+0.70 [+0.60, +0.80]
+  C4_natural_turn2 − C4_natural_turn1                          Δ=+0.11 [+0.04, +0.18]
+  C3_innie_empty_natural_turn2 − C1_none_natural_turn2         Δ=+0.71 [+0.58, +0.86]
+  C4_natural_turn2 − C2_memory_natural_turn2                   Δ=+0.17 [+0.06, +0.28]
